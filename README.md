@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Rengga 👋
 
-<!--
-**Schnee30/Schnee30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Faceless Shorts creator from Semarang, Indonesia. I build the workflow behind my channel: hook-first scripts, scene-by-scene storyboards with real subject movement, karaoke captions, and publish-ready metadata.
 
-Here are some ideas to get you started:
+## What I make
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Shorts Script & Storyboard** — turn any topic into a production-ready 25-35s vertical video package: hook, narration, storyboard, captions, title/description/hashtags.
+  - Repo: https://github.com/Schnee30/shorts-script-storyboard
+  - Skill on Agensi: https://agensi.io/skills/shorts-script-storyboard-topic-to-vertical-video-package
+  - Creator profile: https://agensi.io/creators/nooblesse
+
+## My rules for short video
+
+- Real subject movement in every scene, never a slideshow zoom
+- Full-frame 9:16, one large focal subject
+- Small subtitles, hook in the first 3 seconds
+- No subscribe begging — earn the comment instead
